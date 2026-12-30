@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFFFFF">
+<title>Letters Up Privacy Policy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap">
+<style>
+:root { color-scheme: light; --navy:#161B3D; --soft:#46536F; --blue:#2D5BE8; --red:#D9432B; --tint:#E6E9F8; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #FFFFFF; }
+body { color: var(--navy); font-family: "Fredoka", "Nunito", system-ui, -apple-system, sans-serif; font-size: 17px; line-height: 1.45; }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+.wrap { width: 100%; max-width: 520px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.bar { position: sticky; top: 0; z-index: 5; background: #FFFFFF; border-bottom: 1px solid #E1E7F2; }
+.bar .wrap { height: 60px; padding-left: max(8px, env(safe-area-inset-left, 0px)); padding-right: max(8px, env(safe-area-inset-right, 0px)); display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; }
+.bar .title { text-align: center; font-size: 18px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.back { width: 44px; height: 44px; display: grid; place-items: center; color: inherit; }
+.doc { padding-top: 22px; padding-bottom: 8px; display: grid; gap: 12px; }
+.doc > * { min-width: 0; }
+.doc h1 { margin: 0; font-size: 30px; line-height: 1.1; font-weight: 700; text-wrap: balance; }
+.doc h2 { margin: 16px 0 0; font-size: 22px; line-height: 1.15; font-weight: 700; }
+.doc p { margin: 0; overflow-wrap: anywhere; }
+.doc .soft { color: var(--soft); }
+.doc a { color: var(--blue); font-weight: 500; }
+.doc strong { font-weight: 600; }
+.doc ul { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
+.card { padding: 16px; border-radius: 18px; background: var(--tint); display: grid; gap: 12px; }
+.foot { display: flex; justify-content: center; gap: 12px; padding: 14px 0 24px; }
+.foot a { display: flex; align-items: center; min-height: 44px; padding: 0 14px; font-size: 17px; font-weight: 600; color: inherit; }
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="back" id="back" href="./" aria-label="Back"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a><span class="title">Letters Up</span></div></header>
+<main class="wrap doc">
+<h1>Letters Up privacy policy</h1>
+  <p class="soft">Last updated: 30 December 2026</p>
+  <p>Letters Up is a word game made by Yatan Tech ("we", "us"), an independent developer. If anything is unclear, write to <a href="mailto:yatantech.support@gmail.com">yatantech.support@gmail.com</a>.</p>
+
+  <h2>The short version</h2>
+  <div class="card"><ul><li>There are no accounts, no ads, no analytics and no tracking in the game.</li><li>Calm, Rush and today's word work without the internet and stay on your phone.</li><li>Something is sent only when you use challenges.</li></ul></div>
+
+  <h2>Information saved on your phone</h2>
+  <p>Your scores, coins, streak, settings, unfinished games and the challenges you have joined are saved on your phone. Uninstalling the game deletes them.</p>
+
+  <h2>Challenges</h2>
+  <p>Friend, weekly and monthly challenges use our server. It receives:</p>
+  <ul><li>a random id the app makes on your phone</li><li>the name you choose for the scoreboard</li><li>your score for each word, and which challenge it belongs to</li></ul>
+  <p>Like any server, it sees your internet address while you are connected. We do not store it. We do not collect your real name, email, phone number, location or contacts.</p>
+  <p>The server runs on Cloudflare (Workers and D1). Information is encrypted on the way there.</p>
+
+  <h2>Who can see your name</h2>
+  <p>In a friend challenge, people in that challenge see your name and score. In the weekly and monthly challenges, anyone playing them can see the top three names and scores. Please do not use your full name or anything private. Rude names are filtered, and you can report a name in the weekly and monthly challenges by tapping it twice.</p>
+
+  <h2>Deleting your information</h2>
+  <p>In the game, open Settings and tap "Delete my challenge scores" twice. This removes your name and scores from the server. You can also write to <a href="mailto:yatantech.support@gmail.com">yatantech.support@gmail.com</a>. Scores are kept until you delete them or we remove them.</p>
+
+  <h2>Children</h2>
+  <p>Letters Up is suitable for everyone but is not aimed at children. Because scoreboards show names that players type, parents should know this before a child joins a challenge.</p>
+
+  <h2>Changes</h2>
+  <p>If we change how the game uses information, we will update this page and the date at the top.</p>
+
+  <h2>Contact</h2>
+  <p>Yatan Tech<br><a href="mailto:yatantech.support@gmail.com">yatantech.support@gmail.com</a></p>
+
+</main>
+<footer class="wrap foot"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></footer>
+<script>document.getElementById("back").addEventListener("click", function (e) { if (document.referrer.indexOf(location.origin) === 0 && history.length > 1) { e.preventDefault(); history.back(); } });</script>
+</body>
+</html>
