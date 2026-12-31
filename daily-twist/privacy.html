@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFFFFF">
+<title>Daily Twist Privacy Policy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap">
+<style>
+:root { color-scheme: light; --navy:#14213D; --soft:#46536F; --blue:#4B35C8; --red:#D9432B; --tint:#E6E9F8; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #FFFFFF; }
+body { color: var(--navy); font-family: "Fredoka", "Nunito", system-ui, -apple-system, sans-serif; font-size: 17px; line-height: 1.45; }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+.wrap { width: 100%; max-width: 520px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.bar { position: sticky; top: 0; z-index: 5; background: #FFFFFF; border-bottom: 1px solid #E1E7F2; }
+.bar .wrap { height: 60px; padding-left: max(8px, env(safe-area-inset-left, 0px)); padding-right: max(8px, env(safe-area-inset-right, 0px)); display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; }
+.bar .title { text-align: center; font-size: 18px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.back { width: 44px; height: 44px; display: grid; place-items: center; color: inherit; }
+.doc { padding-top: 22px; padding-bottom: 8px; display: grid; gap: 12px; }
+.doc > * { min-width: 0; }
+.doc h1 { margin: 0; font-size: 30px; line-height: 1.1; font-weight: 700; text-wrap: balance; }
+.doc h2 { margin: 16px 0 0; font-size: 22px; line-height: 1.15; font-weight: 700; }
+.doc p { margin: 0; overflow-wrap: anywhere; }
+.doc .soft { color: var(--soft); }
+.doc a { color: var(--blue); font-weight: 500; }
+.doc strong { font-weight: 600; }
+.doc ul { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
+.card { padding: 16px; border-radius: 18px; background: var(--tint); display: grid; gap: 12px; }
+.foot { display: flex; justify-content: center; gap: 12px; padding: 14px 0 24px; }
+.foot a { display: flex; align-items: center; min-height: 44px; padding: 0 14px; font-size: 17px; font-weight: 600; color: inherit; }
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="back" id="back" href="./" aria-label="Back"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a><span class="title">Daily Twist</span></div></header>
+<main class="wrap doc">
+<h1>Daily Twist privacy policy</h1>
+<p class="soft">Last updated: 31 December 2026</p>
+<p>Daily Twist is a puzzle game made by Yatan Tech ("we", "us"), an independent developer. If anything is unclear, write to <a href="mailto:yatantech.support@gmail.com">yatantech.support@gmail.com</a>.</p>
+<h2>The short version</h2>
+<div class="card"><ul><li>No account, no email, no ads and no tracking.</li><li>Playing needs no internet and sends nothing.</li><li>Something is sent only if you join the ranks.</li></ul></div>
+<h2>Saved on your phone</h2>
+<p>Your results, streak, settings and unfinished games stay on your phone. Uninstalling the app deletes them.</p>
+<h2>If you join the ranks</h2>
+<p>Our server receives:</p>
+<ul><li>a random id made for this app</li><li>your game name, made up by the app or typed by you (we add a number to it)</li><li>the country you pick</li><li>your points, times and results, and the day you played</li></ul>
+<p>The app asks your birth year so that players under 16 do not join. The year stays on your phone and is never sent. We never ask for your location.</p>
+<p>Like any server, ours sees your internet address while you are connected. It is used to limit abuse and is not stored with your name or scores.</p>
+<p>The server runs on Cloudflare (Workers and D1), which keeps the data for us. It is encrypted on the way there. We do not sell it or share it for advertising.</p>
+<h2>Who can see what</h2>
+<p>Other players see your game name and your points. Please do not use your real name or anything private as a game name. Rude names are refused. Tap a typed name in the ranks to report it; a name reported by three players is removed.</p>
+<h2>How long we keep it</h2>
+<p>Scores older than 13 months are deleted automatically, and so are players who have not played for 13 months.</p>
+<h2>Deleting your information</h2>
+<p>In the app, open Settings and choose "Delete my data". Your name and scores are removed from the server at once. You can also write to <a href="mailto:yatantech.support@gmail.com">yatantech.support@gmail.com</a> with your game name.</p>
+<h2>Your rights</h2>
+<p>You can ask us what we hold about your game name, to correct it or to delete it.</p>
+<h2>Changes</h2>
+<p>If we change how the app uses information, we will update this page and the date at the top.</p>
+<h2>Contact</h2>
+<p>Yatan Tech<br><a href="mailto:yatantech.support@gmail.com">yatantech.support@gmail.com</a></p>
+</main>
+<footer class="wrap foot"><a href="privacy.html">Privacy</a><a href="support.html">Support</a></footer>
+<script>document.getElementById("back").addEventListener("click", function (e) { if (document.referrer.indexOf(location.origin) === 0 && history.length > 1) { e.preventDefault(); history.back(); } });</script>
+</body>
+</html>
